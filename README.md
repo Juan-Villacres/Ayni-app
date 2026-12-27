@@ -144,8 +144,8 @@ Para hacer tu propio Ayni, descarga o bifurca (*fork*) una copia.
 ## Autoría
 
 **Juan Carlos Villacrés Bolaños** · Quito, Ecuador
-Físico (Escuela Politécnica Nacional), MPhil en Filosofía (University of Edinburgh), máster en
-Inteligencia Artificial, en Ciencia Política y en Ecología Política.
+Físico (Escuela Politécnica Nacional), MSc en Filosofía (The University of Edinburgh), máster en
+Inteligencia Artificial, y en Ecología Política y alternativas al desarrollo.
 Diseño, investigación y dirección del proyecto; desarrollo asistido por IA.
 
 [Portafolio](https://juan-villacres.github.io) · [GitHub](https://github.com/Juan-Villacres)
