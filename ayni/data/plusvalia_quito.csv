@@ -1,0 +1,34 @@
+# Valor del suelo/vivienda por zona de Quito, para la capacidad inicial de trueque.
+# Cada fila: clave,tipo,usd_m2,media_de_la_fuente,fuente
+# El índice relativo de una zona es usd_m2 / media_de_la_fuente (así se pueden mezclar
+# fuentes con escalas distintas).  Editable: si consiguen el avalúo catastral municipal
+# (AIVA) por barrio, reemplacen estas filas y la app lo usará tal cual.
+clave,tipo,usd_m2,media_fuente,fuente
+AZ Tumbaco,zonal,1708,1230,"Plusvalía, Índice de Venta Quito, julio 2025"
+AZ Eugenio Espejo,zonal,1248,1230,"Plusvalía, Índice de Venta Quito, julio 2025"
+AZ Manuela Sáenz,zonal,1034,1230,"Plusvalía, Índice de Venta Quito, julio 2025"
+AZ Los Chillos,zonal,952,1230,"Plusvalía, Índice de Venta Quito, julio 2025"
+AZ La Delicia,zonal,898,1230,"Plusvalía, Índice de Venta Quito, julio 2025"
+AZ Calderón,zonal,836,1230,"Plusvalía, Índice de Venta Quito, julio 2025"
+AZ Eloy Alfaro,zonal,800,1230,"Plusvalía, Índice de Venta Quito, julio 2025"
+AZ Quitumbe,zonal,640,1230,"Plusvalía, Índice de Venta Quito, julio 2025"
+Cumbayá,parroquia,1793,1230,"Plusvalía, Índice de Venta Quito, julio 2025"
+Turubamba,parroquia,529,1230,"Plusvalía, Índice de Venta Quito, julio 2025"
+Tumbaco,parroquia,1485,1233,"Plusvalía, informe junio 2025 (El Oficial)"
+Iñaquito,parroquia,1425,1233,"Plusvalía, informe junio 2025 (El Oficial)"
+Solanda,parroquia,633,1217,"Plusvalía, informe abril 2025 (KCH)"
+Chilibulo,parroquia,671,1217,"Plusvalía, informe abril 2025 (KCH)"
+González Suárez,sector,1358,755,"Geo Propiedades Ecuador, estadísticas Quito, nov 2026"
+La Carolina,sector,1411,755,"Geo Propiedades Ecuador, estadísticas Quito, nov 2026"
+Quito Tenis,sector,1012,755,"Geo Propiedades Ecuador, estadísticas Quito, nov 2026"
+Bellavista,sector,912,755,"Geo Propiedades Ecuador, estadísticas Quito, nov 2026"
+Monteserrín,sector,922,755,"Geo Propiedades Ecuador, estadísticas Quito, nov 2026"
+El Bosque,sector,855,755,"Geo Propiedades Ecuador, estadísticas Quito, nov 2026"
+La Primavera,sector,1146,755,"Geo Propiedades Ecuador, estadísticas Quito, nov 2026"
+Granda Centeno,sector,1045,755,"Geo Propiedades Ecuador, estadísticas Quito, nov 2026"
+La Armenia,sector,630,755,"Geo Propiedades Ecuador, estadísticas Quito, nov 2026"
+El Condado,sector,777,755,"Geo Propiedades Ecuador, estadísticas Quito, nov 2026"
+Miravalle,sector,832,755,"Geo Propiedades Ecuador, estadísticas Quito, nov 2026"
+Nayón,sector,648,755,"Geo Propiedades Ecuador, estadísticas Quito, nov 2026"
+Conocoto,sector,434,755,"Geo Propiedades Ecuador, estadísticas Quito, nov 2026"
+Puembo,sector,409,755,"Geo Propiedades Ecuador, estadísticas Quito, nov 2026"

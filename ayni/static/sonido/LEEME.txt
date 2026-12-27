@@ -1,0 +1,11 @@
+rio.mp3 — sonido de río que acompaña «Acerca de Ayni».
+
+Origen: «EcosuMaia - Lama dei Peligni, Fiume Aventino in Primavera - Sabato 4 Maggio 2024»,
+de EcosuMaia en Freesound: https://freesound.org/s/790231/
+Licencia: Creative Commons 0 (CC0, dominio público). Se puede copiar, modificar y
+distribuir, incluso con fines comerciales, sin pedir permiso. No exige dar crédito,
+pero se lo damos con gusto.
+
+Arreglo para Ayni: se tomaron 70 s (del minuto 4:22 al 5:32), se quitó un zumbido agudo del
+grabador (filtro bajo 11 kHz), se igualó el volumen (−20 LUFS) y los últimos 6 s se
+funden con los primeros para que se repita sin costura (64 s, MP3 96 kbps).

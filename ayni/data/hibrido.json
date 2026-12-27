@@ -1,0 +1,66 @@
+{
+  "model": "minilm-ayni",
+  "trained": "2026-11-30 03:29",
+  "n_pares": 192,
+  "recuperacion": 0.56,
+  "sin_reranker": {
+    "features": [
+      "cos",
+      "lex",
+      "missing_action",
+      "uncovered",
+      "same_cat"
+    ],
+    "w": {
+      "cos": 4.3508,
+      "lex": 1.1658,
+      "missing_action": -1.5572,
+      "uncovered": -2.2139,
+      "same_cat": 1.8817
+    },
+    "b": -4.6417,
+    "threshold": 0.35,
+    "validacion_cruzada": {
+      "exactitud": 0.87,
+      "precision": 0.898,
+      "recall": 0.905,
+      "falsos_positivos": 13,
+      "falsos_negativos": 12
+    }
+  },
+  "solo_lexico": {
+    "exactitud": 0.833,
+    "precision": 0.892,
+    "recall": 0.849,
+    "falsos_positivos": 13,
+    "falsos_negativos": 19
+  },
+  "reranker": "reranker",
+  "con_reranker": {
+    "features": [
+      "cos",
+      "rr",
+      "lex",
+      "missing_action",
+      "uncovered",
+      "same_cat"
+    ],
+    "w": {
+      "cos": 2.8228,
+      "rr": 4.1444,
+      "lex": 0.8257,
+      "missing_action": -1.6632,
+      "uncovered": -2.2885,
+      "same_cat": 2.0545
+    },
+    "b": -4.0515,
+    "threshold": 0.47,
+    "validacion_cruzada": {
+      "exactitud": 0.896,
+      "precision": 0.914,
+      "recall": 0.929,
+      "falsos_positivos": 11,
+      "falsos_negativos": 9
+    }
+  }
+}

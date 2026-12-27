@@ -1,0 +1,6 @@
+# Filtro de desnudos (NudeNet, modelo libre ~12 MB).
+# En Python 3.15 todavía no existe onnxruntime: instala NudeNet SIN dependencias y OpenCV;
+# Ayni ejecuta el modelo con OpenCV (ayni/nudity.py).
+#   pip install --no-deps nudenet
+#   pip install -r requirements-fotos.txt
+opencv-python-headless>=4.8

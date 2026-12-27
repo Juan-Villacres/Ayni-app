@@ -1,0 +1,115 @@
+# Nivel de precio de bienes y servicios, para revisar la capacidad inicial de trueque (v0.9).
+# No existe una base pública y gratuita que clasifique lo que se intercambia en un trueque en
+# cinco niveles de precio; esta tabla la escribió Claude con precios típicos de Quito en 2026
+# y es un punto de partida: revísenla en comunidad.  Cada fila es un concepto del léxico
+# (conceptos.txt); un ítem toma el nivel del concepto más específico que menciona y, si no
+# menciona ninguno, el de su categoría.
+#   1 muy barato  (< 5 USD)      2 barato  (5–20 USD)      3 ni caro ni barato  (20–60 USD)
+#   4 caro  (60–200 USD)         5 muy caro  (> 200 USD)
+concepto,nivel,referencia
+pan,1,una funda de pan ~1-3 USD
+dulces,1,postres y dulces caseros ~1-5 USD
+bebidas,1,jugos y bebidas ~1-4 USD
+frutas_verduras,1,una funda de verduras ~2-5 USD
+granos,2,una libra o un quintal pequeño ~2-15 USD
+lacteos,2,queso o leche ~2-8 USD
+semillas,1,semillas nativas ~1-5 USD
+plantas_cuidado,2,plantas y su cuidado ~3-15 USD
+huerta,2,asesoría o plantas de huerta ~5-20 USD
+conservas,2,mermeladas y conservas ~3-8 USD
+comida_preparada,2,un almuerzo ~3-6 USD; para varias personas hasta ~20 USD
+comida_consciente,2,comida orgánica preparada ~5-15 USD
+carne,2,carne ~5-15 USD
+accesorios,2,bisutería y accesorios ~3-20 USD
+infantil,2,ropa de niño ~5-20 USD
+camisa,2,una camisa o blusa ~10-25 USD
+pantalon,2,un pantalón ~12-30 USD
+ropa_circular,2,ropa de segunda mano ~3-15 USD
+reparacion_ropa,1,arreglo de basta o cierre ~2-5 USD
+costura,2,costura y confección ~5-30 USD
+saco,3,un saco o chompa de lana ~15-40 USD
+vestido,3,un vestido ~20-60 USD
+calzado,3,un par de zapatos ~20-60 USD
+abrigo,3,una chompa o abrigo ~25-70 USD
+libros,2,un libro ~5-20 USD
+lectura,2,clases de lectura ~5-10 USD la hora
+tareas,2,ayuda con tareas ~5-8 USD la hora
+matematicas,2,clases de matemáticas ~8-15 USD la hora
+fisica_quimica,2,clases de física o química ~8-15 USD la hora
+humanidades,2,clases de humanidades ~8-15 USD la hora
+educacion_popular,1,talleres comunitarios ~0-5 USD
+idiomas,2,una clase de idioma ~8-20 USD
+ingles,2,una clase de inglés ~8-20 USD
+frances,2,una clase de francés ~10-20 USD
+aleman,2,una clase de alemán ~10-20 USD
+italiano,2,una clase de italiano ~10-20 USD
+portugues,2,una clase de portugués ~10-20 USD
+chino,3,una clase de chino ~15-30 USD
+japones,3,una clase de japonés ~15-30 USD
+kichwa,2,una clase de kichwa ~5-15 USD
+shuar,2,una clase de shuar ~5-15 USD
+senas,2,una clase de lengua de señas ~8-15 USD
+musica,2,una clase de música ~10-20 USD
+baile,2,una clase de baile ~5-15 USD
+danza,2,una clase de danza ~5-15 USD
+deporte,2,una clase deportiva ~5-15 USD
+equitacion,3,una clase de equitación ~25-40 USD
+programacion,3,clases de programación ~15-30 USD la hora
+practicas_corporales,2,yoga o tai chi ~5-12 USD
+masajes,3,un masaje ~20-40 USD
+belleza,2,manicure o maquillaje ~5-20 USD
+peluqueria,2,un corte de cabello ~3-15 USD
+nutricion,3,consulta de nutrición ~25-40 USD
+medicina_ancestral,2,consulta con sabedora ~5-20 USD
+enfermeria,3,cuidados de enfermería ~20-40 USD
+fisioterapia,3,una sesión de fisioterapia ~20-35 USD
+medicina_general,3,consulta médica ~25-40 USD
+psicologia,3,consulta psicológica ~25-50 USD
+optica,4,lentes con medida ~60-200 USD
+odontologia,4,calzar una muela o tratamiento dental ~40-150 USD
+salud_profesional,3,consulta profesional de salud ~25-50 USD
+cuidado_ninos,2,cuidar niños unas horas ~5-20 USD
+cuidado_mayores,3,cuidar a una persona mayor un día ~20-40 USD
+mascotas,2,pasear o cuidar mascotas ~5-15 USD
+limpieza,3,limpieza de una casa ~20-40 USD
+gasfiteria,3,arreglo de gasfitería ~20-60 USD
+electricidad,3,arreglo eléctrico ~20-60 USD
+carpinteria,3,un arreglo o mueble pequeño de carpintería ~20-80 USD
+albanileria,4,obra de albañilería ~60-300 USD
+bioconstruccion,4,bioconstrucción ~100-500 USD
+mecanica,3,arreglo mecánico ~20-100 USD
+soporte_tecnico,2,formateo o arreglo de computadora ~15-30 USD
+tecnologia_servicios,3,servicio tecnológico (página web, etc.) ~30-150 USD
+software_libre,2,instalar software libre ~10-20 USD
+equipos,5,una computadora o celular ~150-800 USD
+electrodomesticos,4,un electrodoméstico ~60-400 USD
+herramientas,3,herramientas ~10-80 USD
+fotografia,4,fotos de un evento ~80-300 USD
+diseno,3,diseño gráfico ~30-100 USD
+grafica,3,diseño gráfico ~30-100 USD
+artesania,2,una artesanía ~5-30 USD
+literatura,2,un libro o taller literario ~5-20 USD
+escenicas,2,una función o taller ~5-20 USD
+cine,2,una función o taller de cine ~5-20 USD
+mudanza,4,una mudanza en camioneta ~60-150 USD
+viajes,3,un viaje en carro dentro de Quito ~10-40 USD
+bici,2,arreglo de bicicleta ~5-25 USD
+entregas,1,un delivery dentro de Quito ~2-5 USD
+abogacia,4,asesoría o trámite legal ~60-300 USD
+contabilidad,3,declaración de impuestos ~30-80 USD
+ingenieria,5,planos o estudio de ingeniería ~200-1000 USD
+# categorías (cuando el ítem no menciona un concepto más específico)
+@alimentos,2,
+@ropa,3,
+@hogar,3,
+@salud,3,
+@educacion,2,
+@cuidados,2,
+@oficios,3,
+@tecnologia,3,
+@transporte,2,
+@entregas,1,
+@arte,2,
+@agro,2,
+@profesional,4,
+@otros,2,

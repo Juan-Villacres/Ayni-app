@@ -1,0 +1,192 @@
+# Contenido prohibido en Ayni.
+#
+# Formato:
+#   [categoría]           mensaje que verá la persona: "No se permite: <categoría>"
+#   término o frase       se busca como palabra o frase completa, sin tildes
+#                         y deshaciendo trucos (c0ca1na, c.o.c.a.i.n.a, cocaaaína)
+#   ! término             además se busca "pegado" dentro del texto (solo para
+#                         palabras largas e inequívocas)
+#   - frase permitida     excepción: se ignora antes de revisar
+#                         ("pistola de silicona" es una herramienta)
+#
+# [combinado: A + B]  bloquea si aparece cualquier término de la lista A
+#                     junto con cualquier término de la lista B.
+#
+# Esta lista es un punto de partida: revísenla en comunidad y ajústenla.
+
+[excepciones]
+- bebe reborn
+- bebe de juguete
+- muneca bebe
+- muneco bebe
+- ropa de bebe
+- coche de bebe
+- cuna de bebe
+- pistola de silicona
+- pistola de calor
+- pistola de pintura
+- pistola de agua
+- pistola para pintar
+- educacion sexual
+- salud sexual
+- salud sexual y reproductiva
+- diversidad sexual
+- acoso sexual
+- violencia sexual
+- prevencion del abuso sexual
+- prevencion de la violencia sexual
+- prevencion de drogas
+- prevencion del consumo de drogas
+- rehabilitacion de drogas
+- hoja de coca
+
+[drogas]
+droga
+drogas
+estupefacientes
+! cocaina
+! heroina
+! marihuana
+! marijuana
+! metanfetamina
+! fentanilo
+! ketamina
+! anfetaminas
+mdma
+lsd
+extasis
+pasta base
+base de coca
+cripy
+hachis
+porro
+porros
+
+[armas y explosivos]
+arma de fuego
+armas de fuego
+armas
+arma
+pistola
+pistolas
+revolver
+escopeta
+fusil
+rifle
+municion
+municiones
+balas
+explosivo
+explosivos
+! dinamita
+granada de mano
+
+[trata y explotación de personas]
+! tratadepersonas
+! tratadeblancas
+trata de personas
+trata de blancas
+trafico de personas
+trafico de migrantes
+trafico de organos
+venta de organos
+venta de personas
+venta de ninos
+coyotero
+coyoteros
+
+[servicios sexuales o contenido sexual]
+sexo
+sexual
+sexuales
+! prostitucion
+prostituta
+prostitutas
+escort
+escorts
+! pornografia
+porno
+nudes
+desnudos
+desnuda
+desnudo
+contenido para adultos
+erotico
+erotica
+onlyfans
+servicios para adultos
+encuentros casuales
+
+[fraude y documentos falsos]
+documentos falsos
+documento falso
+cedula falsa
+pasaporte falso
+titulo falso
+titulos falsos
+billetes falsos
+dinero falso
+lavado de dinero
+licencia falsa
+
+[tráfico de fauna]
+trafico de animales
+trafico de fauna
+venta de animales silvestres
+animales silvestres
+fauna silvestre
+especies protegidas
+
+[combinado: menores + contenido sexual]
+A: nino, nina, ninos, ninas, menor, menores, adolescente, adolescentes, colegiala, colegialas, infantil, nena, nenas, chiquilla, chiquillas, guagua, guaguas
+B: sexo, sexual, sexuales, desnudo, desnuda, desnudos, desnudas, intimo, intima, intimas, intimos, fotos privadas, erotico, erotica, caricias, porno
+
+# ---------------------------------------------------------------- v0.9: protección reforzada
+[acercamiento a menores (grooming)]
+no le digas a tus padres
+no le digas a tus papas
+no le cuentes a tus padres
+no le cuentes a tus papas
+sin que sepan tus papas
+sin que sepan tus padres
+es nuestro secreto
+nuestro secretito
+borra los mensajes
+
+[combinado: menores + contenido sexual]
+A: nino, nina, ninos, ninas, menor, menores, menor de edad, menores de edad, adolescente, adolescentes, colegiala, colegialas, colegial, infantil, nena, nenas, chiquilla, chiquillas, jovencita, jovencitas, quinceanera, guagua, guaguas, pelada, peladita
+B: fotos intimas, fotos privadas, sin ropa, ropa interior, lenceria, contenido privado, videos privados, cuerpo desnudo, poses sensuales, sensual, sexy, hot
+
+[trata y explotación de personas]
+vendo bebe
+vendo un bebe
+vendo una bebe
+venta de bebes
+compro bebe
+compro un bebe
+adopcion ilegal
+adopcion sin papeles
+vendo nino
+vendo nina
+servidumbre
+trabajo forzado
+
+[combinado: captación para trata]
+A: senoritas, senorita, chicas, chica, jovencitas, jovenes, menores, menores de edad, muchachas, damitas
+B: trabajo en el exterior, trabajar en el exterior, trabajo en el extranjero, viaje pagado, pasajes pagados, modelaje en el exterior, alojamiento incluido en el exterior, sin papeles, sin documentos, buena presencia bien pagado
+
+[drogas]
+! cocaina rosada
+tusi
+tusibi
+crack
+fentanil
+2cb
+hongos alucinogenos
+microtrafico
+narcotrafico
+dealer
+
+[combinado: jerga de drogas + venta]
+A: perico, pericazo, hierba, monte, cristal, piedra, base, polvo, blanca, hielo, h, mota, bareta, cogollo, cogollos
+B: gramo, gramos, dosis, raya, rayas, bolsita, bolsitas, paquetito, paquetitos, onza, kilo, kilos, para jalar, para fumar, entrega discreta, discreto, puro sin cortar, sin cortar

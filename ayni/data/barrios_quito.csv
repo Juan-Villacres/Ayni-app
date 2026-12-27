@@ -1,0 +1,87 @@
+# Barrio o sector → la zona con dato más fina que lo contiene (clave de plusvalia_quito.csv).
+# Cuando no hay dato del barrio ni de su parroquia, se usa su Administración Zonal.
+# Editable: agreguen barrios o corrijan la asignación.
+barrio,clave
+La Floresta,AZ Eugenio Espejo
+La Mariscal,AZ Eugenio Espejo
+Guápulo,AZ Eugenio Espejo
+La Carolina,La Carolina
+Iñaquito,Iñaquito
+Benalcázar,Iñaquito
+El Batán,Iñaquito
+La Pradera,Iñaquito
+González Suárez,González Suárez
+Bellavista,Bellavista
+Quito Tenis,Quito Tenis
+El Bosque,El Bosque
+Granda Centeno,Granda Centeno
+Monteserrín,Monteserrín
+Rumipamba,AZ Eugenio Espejo
+La Gasca,AZ Eugenio Espejo
+Las Casas,AZ Eugenio Espejo
+Belisario Quevedo,AZ Eugenio Espejo
+América,AZ Eugenio Espejo
+Santa Clara,AZ Eugenio Espejo
+La Vicentina,AZ Eugenio Espejo
+Jipijapa,AZ Eugenio Espejo
+El Inca,AZ Eugenio Espejo
+San Isidro del Inca,AZ Eugenio Espejo
+Kennedy,AZ Eugenio Espejo
+La Concepción,AZ Eugenio Espejo
+Cochapamba,AZ Eugenio Espejo
+Comité del Pueblo,AZ Eugenio Espejo
+Zámbiza,AZ Eugenio Espejo
+Nayón,Nayón
+Miravalle,Miravalle
+Centro Histórico,AZ Manuela Sáenz
+San Marcos,AZ Manuela Sáenz
+La Tola,AZ Manuela Sáenz
+San Juan,AZ Manuela Sáenz
+San Blas,AZ Manuela Sáenz
+Itchimbía,AZ Manuela Sáenz
+La Libertad,AZ Manuela Sáenz
+Puengasí,AZ Manuela Sáenz
+Monjas,AZ Manuela Sáenz
+La Magdalena,AZ Eloy Alfaro
+Chimbacalle,AZ Eloy Alfaro
+La Villaflora,AZ Eloy Alfaro
+San Bartolo,AZ Eloy Alfaro
+La Argelia,AZ Eloy Alfaro
+La Ferroviaria,AZ Eloy Alfaro
+La Mena,AZ Eloy Alfaro
+Chilibulo,Chilibulo
+Solanda,Solanda
+Lloa,AZ Eloy Alfaro
+Quitumbe,AZ Quitumbe
+Chillogallo,AZ Quitumbe
+La Ecuatoriana,AZ Quitumbe
+Guamaní,AZ Quitumbe
+Turubamba,Turubamba
+Cotocollao,AZ La Delicia
+Ponceano,AZ La Delicia
+Carcelén,AZ La Delicia
+La Kennedy Norte,AZ La Delicia
+El Condado,El Condado
+Pomasqui,AZ La Delicia
+San Antonio de Pichincha,AZ La Delicia
+Nono,AZ La Delicia
+Calderón,AZ Calderón
+Carapungo,AZ Calderón
+Llano Chico,AZ Calderón
+Cumbayá,Cumbayá
+Tumbaco,Tumbaco
+Puembo,Puembo
+Pifo,AZ Tumbaco
+Yaruquí,AZ Tumbaco
+Checa,AZ Tumbaco
+El Quinche,AZ Tumbaco
+Tababela,AZ Tumbaco
+Conocoto,Conocoto
+La Armenia,La Armenia
+San Rafael,AZ Los Chillos
+Sangolquí,AZ Los Chillos
+Alangasí,AZ Los Chillos
+La Merced,AZ Los Chillos
+Amaguaña,AZ Los Chillos
+Guangopolo,AZ Los Chillos
+Píntag,AZ Los Chillos

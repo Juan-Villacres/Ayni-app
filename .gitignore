@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.db
+*.db-*
+.venv/
+venv/
+.pytest_cache/
+# datos privados de cada instalación: nunca al repositorio
+correo.ini
+vapid.json
+media/
+modelos/
+demo_guia/

@@ -1,0 +1,181 @@
+# Léxico de conceptos de Ayni (español de Ecuador).
+#
+# Cada línea:   concepto < padre: término, término, término
+#   - El concepto agrupa palabras que, para un trueque, significan lo mismo
+#     o casi lo mismo ("muela" y "dentista" piden el mismo servicio).
+#   - "< padre" (opcional) dice a qué concepto amplio pertenece.
+#   - Los conceptos amplios empiezan con *.  Compartir solo un concepto amplio
+#     ("médico" y "dentista" son ambos *salud) cuenta como afinidad débil.
+#   - Una palabra puede estar en varios conceptos.
+#   - Escribe las palabras sin preocuparte por tildes, mayúsculas ni plurales.
+#   - Usa palabras sueltas: cada palabra se interpreta por separado.
+#
+# Amplíalo con la comunidad: cada línea nueva mejora el emparejamiento.
+
+# ---------------------------------------------------------------- amplios
+*salud: salud, bienestar, terapia, terapeuta, curar, curacion
+*educacion: educacion, clase, clases, curso, taller, tutoria, tutor, profesor, profesora, maestro, maestra, ensenar, aprender, aprendizaje, refuerzo, nivelacion
+*idiomas < educacion: idioma, idiomas, lengua, lenguas, traduccion, traducir, traductor
+*reparacion: arreglar, arreglo, reparar, reparacion, componer, compostura, mantenimiento, instalar, instalacion, revisar, revision, tecnico, tecnica
+*alimentos: comida, alimento, alimentos, comer, almuerzo, desayuno, merienda, cocinado, preparado
+*ropa: ropa, prenda, prendas, vestimenta, vestir
+*hogar: hogar, casa, mueble, muebles, decoracion, menaje
+*cuidado: cuidar, cuidado, cuidados, acompanar, acompanamiento
+*transporte: transporte, llevar, traslado, trasladar, movilizar, viaje, flete, mudanza
+*arte: arte, artistico, artistica, cultura, cultural
+*agro: agro, campo, cultivo, cultivar, sembrar, siembra, cosecha, huerto, huerta, chacra, agricultura, agricola
+*tecnologia: tecnologia, digital, informatica, computacion, sistemas
+
+# ---------------------------------------------------------------- salud
+medicina_general < salud: medico, medica, medicina, doctor, doctora, consulta, chequeo, general, receta
+odontologia < salud: muela, muelas, diente, dientes, dental, dentales, dentista, odontologia, odontologo, odontologa, caries, calzar, calza, calzada, ortodoncia, brackets, endodoncia, extraccion, encias
+fisioterapia < salud: fisioterapia, fisioterapeuta, rehabilitacion, masaje, masajes, masajista, contractura, quiropractico, espalda
+psicologia < salud: psicologo, psicologa, psicologia, psicoterapia, escucha, ansiedad, emocional, consejeria
+enfermeria < salud: enfermera, enfermero, enfermeria, inyeccion, inyecciones, curaciones, presion, signos
+nutricion < salud: nutricion, nutricionista, dieta, alimentacion
+optica < salud: optica, optometra, lentes, gafas, anteojos, vista
+medicina_ancestral < salud: ancestral, plantas, medicinales, yachak, partera, limpia, sobador
+peluqueria < salud: peluqueria, peluquero, peluquera, corte, cabello, pelo, barberia, barbero, tinte, peinado, manicure, pedicure, unas
+
+# ---------------------------------------------------------------- educación
+ingles < idiomas: ingles, english
+frances < idiomas: frances, french
+kichwa < idiomas: kichwa, quichua, runashimi
+portugues < idiomas: portugues
+aleman < idiomas: aleman
+matematicas < educacion: matematica, matematicas, algebra, calculo, aritmetica, geometria, estadistica, trigonometria
+fisica_quimica < educacion: fisica, quimica, biologia, ciencias
+musica < educacion: musica, musical, guitarra, piano, charango, violin, quena, canto, cantar, bateria, ukelele, solfeo
+programacion < educacion: programacion, programar, python, javascript, codigo, software, desarrollo, web
+lectura < educacion: lectura, leer, escritura, escribir, redaccion, ortografia, alfabetizacion
+deporte: deporte, futbol, ecuavoley, voley, entrenamiento, entrenador, yoga, gimnasio, natacion, baile, danza, bailar
+
+# ---------------------------------------------------------------- oficios
+gasfiteria < reparacion: gasfiteria, gasfiter, plomero, plomeria, tuberia, tuberias, llave, llaves, grifo, fuga, fugas, desague, inodoro, lavabo, ducha, calefon, agua
+electricidad < reparacion: electricidad, electricista, electrico, cable, cables, enchufe, tomacorriente, foco, focos, breaker, cortocircuito, luz
+carpinteria < reparacion: carpinteria, carpintero, madera, mueble, muebles, puerta, puertas, closet, repisa
+albanileria < reparacion: albanil, albanileria, construccion, pared, paredes, pintura, pintar, enlucido, ceramica, baldosa, techo, goteras
+costura < reparacion: costura, coser, costurera, sastre, sastreria, bastas, remendar, remiendo, cierre, zurcir, tejer, tejido, crochet
+mecanica < reparacion: mecanica, mecanico, carro, auto, vehiculo, motor, llanta, llantas, frenos, moto, motocicleta, bicicleta, bici
+soporte_tecnico < reparacion: formatear, formateo, virus, windows, mantenimiento, soporte, tecnico, tecnica
+equipos < tecnologia: computadora, computador, computadoras, laptop, portatil, pc, impresora, celular, celulares, telefono, tablet, pantalla, monitor, teclado, mouse, parlante, audifonos
+
+# ---------------------------------------------------------------- bienes
+pan < alimentos: pan, panes, panaderia, pasteleria, torta, tortas, pastel, galletas, bizcocho
+granos < alimentos: granos, arroz, frejol, frejoles, lenteja, lentejas, quinua, chocho, chochos, maiz, mote, cebada, habas, arveja
+frutas_verduras < alimentos: fruta, frutas, verdura, verduras, hortaliza, hortalizas, legumbres, tomate, papa, papas, cebolla, zanahoria, lechuga, platano, guineo, naranja, mora, babaco
+lacteos < alimentos: leche, queso, quesillo, yogur, lacteos, mantequilla
+carne < alimentos: carne, pollo, chancho, cerdo, res, pescado, huevos, cuy
+conservas < alimentos: mermelada, conserva, conservas, encurtidos, salsa, aji, miel
+semillas < agro: semilla, semillas, plantula, plantulas, plantas, esquejes, abono, compost, humus, bocashi
+herramientas < hogar: herramienta, herramientas, pala, azadon, machete, taladro, martillo, serrucho, escalera, carretilla
+camisa < ropa: camisa, camisas, camiseta, camisetas, blusa, polo, buzo, saco, chompa, sueter
+pantalon < ropa: pantalon, pantalones, jean, jeans, falda, short, calentador
+calzado < ropa: zapato, zapatos, zapatillas, botas, sandalias, calzado, tenis
+abrigo < ropa: abrigo, chaqueta, casaca, poncho, bufanda, guantes, gorro
+infantil < ropa: bebe, coche, cuna, panales, juguete, juguetes
+electrodomesticos < hogar: refrigeradora, nevera, cocina, horno, microondas, licuadora, lavadora, plancha
+libros < educacion: libro, libros, texto, textos, novela, cuaderno, cuadernos, utiles
+
+# ---------------------------------------------------------------- cuidados y otros
+cuidado_ninos < cuidado: ninera, ninero, ninos, nina, nino, guagua, guaguas, tareas
+cuidado_mayores < cuidado: adulto, mayor, mayores, abuelo, abuela, anciano, anciana
+mascotas < cuidado: mascota, mascotas, perro, perros, perra, perras, can, canino, canina, cachorro, cachorros, gato, gatos, gata, gatas, felino, minino, veterinario, veterinaria, veterinarios, paseo, pasear, paseador, paseadora, paseadores, guarderia, adiestramiento, adiestrar, adiestrador, entrenar, correa, collar, banar, bano, peluqueria, croquetas, balanceado, hamster, conejo, conejos, loro, pajaro, pez, peces, tortuga, animal, animales
+limpieza < hogar: limpieza, limpiar, aseo, lavar, lavado, planchar
+fotografia < arte: foto, fotos, fotografia, fotografo, fotografa, video, videos, filmacion, edicion
+diseno < arte: diseno, disenador, disenadora, logo, logotipo, ilustracion, grafico, afiche
+artesania < arte: artesania, artesanias, ceramica, bordado, bordados, tejido, macrame, bisuteria
+mudanza < transporte: mudanza, flete, camioneta, carga, acarreo
+
+# ---------------------------------------------------------------- cultura alternativa (v0.3)
+escenicas < arte: teatro, circo, malabares, malabarismo, clown, payaso, actuacion, titeres, impro, improvisacion, zancos, performance
+cine < arte: cine, cineclub, cortometraje, documental, proyeccion, guion
+literatura < arte: fanzine, fanzines, zine, poesia, poemas, poeta, editorial, encuadernacion, autoedicion, cuentos, narrativa, escritura
+libros < arte: libro, libros, libreria, lectura, novela
+grafica < arte: serigrafia, grabado, risografia, stencil, mural, muralismo, graffiti, ilustracion, dibujo, acuarela, tatuaje, tatuajes
+musica < arte: musica, banda, concierto, tocar, dj, produccion, grabacion, estudio
+danza < arte: danza, baile, bailar, contemporanea, salsa, capoeira
+practicas_corporales < salud: yoga, meditacion, respiracion, taichi, chikung, reiki, acupuntura, biodanza, pilates, temazcal
+comida_consciente < alimentos: vegano, vegana, vegetariano, vegetariana, fermentos, fermentado, kombucha, kefir, masamadre, granola, organico, organica, agroecologico
+huerta < agro: permacultura, agroecologia, huerta, huerto, compostaje, lombricultura, bioconstruccion, semillas, plantas
+bioconstruccion < reparacion: bioconstruccion, bahareque, adobe, tapial, quincha
+software_libre < tecnologia: linux, software, opensource, ubuntu, programacion, python, web, servidor, privacidad
+bici < transporte: bicicleta, bicicletas, bici, bicis, ciclismo, ciclista, ciclopaseo
+educacion_popular < educacion: taller, talleres, facilitacion, minga, asamblea, comunitaria, comunitario
+ropa_circular < ropa: vintage, usada, usado, upcycling, reciclada, bazar, pulgas
+
+# ---------------------------------------------------------------- v0.7: léxico ampliado
+*color: color, colores, rojo, roja, azul, verde, amarillo, amarilla, negro, negra, blanco, blanca, gris, cafe, morado, morada, fucsia, rosado, rosada, rosa, naranja, celeste, beige, vino, turquesa, lila, violeta, dorado, plateado
+*talla: talla, tallas, xs, xl, xxl, pequeno, mediano, grande, numero
+equitacion < deporte: equitacion, caballo, caballos, yegua, potro, montar, cabalgar, cabalgata, cabalgatas, jinete, establo, ecuestre, herradura
+deporte < educacion: deporte, deportes, futbol, ecuavoley, voley, voleibol, basquet, baloncesto, entrenamiento, entrenador, entrenadora, gimnasio, natacion, nadar, correr, running, trote, escalada, escalar, montanismo, andinismo, trekking, senderismo, caminata, ciclismo, patinaje, skate, surf, ajedrez, artes, marciales, karate, boxeo, judo, crossfit, calistenia
+baile < educacion: baile, bailes, bailar, danza, danzas, salsa, bachata, merengue, cumbia, tango, sanjuanito, bomba, marimba, folclor, folklore, reggaeton, hiphop, breakdance, capoeira, ballet
+odontologia < salud: odontologico, odontologica, odontologicos, dentadura, protesis, blanqueamiento, limpieza, dental, profilaxis, muelas, colmillo
+medicina_general < salud: medico, medica, doctor, doctora, medicina, consulta, consultas, receta, chequeo, examen, examenes, presion, glucosa, salud, pediatra, pediatria, ginecologo, ginecologa, ginecologia, dermatologo, dermatologia, cardiologo, internista, cirujano, cirujana
+psicologia < salud: psicologo, psicologa, psicologia, psicoterapia, terapia, terapeuta, consejeria, orientacion, ansiedad, depresion, duelo, emocional, escucha, acompanamiento
+masajes < salud: masaje, masajes, masajista, relajante, descontracturante, reflexologia, drenaje, quiropraxia, sobador, sobada
+belleza < salud: belleza, maquillaje, maquilladora, manicure, pedicure, unas, cejas, depilacion, estetica, facial, peinado, peinados, corte, cortes, cabello, pelo, tinte, barberia, barbero, peluquero, peluquera, trenzas
+# v0.12.14: «comida preparada» (un almuerzo, un plato) es el concepto padre; cada plato es su propio
+# concepto.  Así «humitas» ya no equivale a «encebollado», pero «un almuerzo» sigue
+# cubriendo cualquier plato (el plato es un hijo de «comida preparada»).
+comida_preparada < alimentos: almuerzo, almuerzos, desayuno, desayunos, merienda, meriendas, cena, cenas, plato, platos, platillo, comida, comidas, menu, viandas, lunch, hueca, huecas, picada, piqueo, piqueos
+cocina < comida_preparada: cocinar, cocinero, cocinera, chef, cocina, gastronomia, recetas, catering
+sopa < comida_preparada: sopa, sopas, caldo, caldos, consome, crema, cremas, aguado
+encebollado < comida_preparada: encebollado, encebollados
+ceviche < comida_preparada: ceviche, ceviches, cebiche, cebiches
+locro < comida_preparada: locro, locros
+fanesca < comida_preparada: fanesca
+seco < comida_preparada: seco, secos
+hornado < comida_preparada: hornado
+fritada < comida_preparada: fritada, fritadas
+llapingachos < comida_preparada: llapingacho, llapingachos
+bolon < comida_preparada: bolon, bolones, tigrillo
+empanada < comida_preparada: empanada, empanadas
+tamal < comida_preparada: tamal, tamales
+humita < comida_preparada: humita, humitas
+quimbolito < comida_preparada: quimbolito, quimbolitos
+sanduche < comida_preparada: sanduche, sanduches, sanguche, sanguches, sandwich, sandwiches
+pizza < comida_preparada: pizza, pizzas
+hamburguesa < comida_preparada: hamburguesa, hamburguesas
+salchipapa < comida_preparada: salchipapa, salchipapas, papipollo, papi
+hotdog < comida_preparada: hotdog, hotdogs
+guatita < comida_preparada: guatita
+asado < comida_preparada: asado, asados, parrilla, parrillada, parrilladas, pincho, pinchos, brocheta, brochetas, chuzo, chuzos
+colada < comida_preparada: colada, coladas, morocho
+bebidas < alimentos: cafe, te, aguita, jugo, jugos, batido, batidos, chicha, chocolate, cacao, vino, cerveza, artesanal, kombucha, horchata
+dulces < alimentos: dulce, dulces, postre, postres, helado, helados, chocolate, chocolates, bombones, alfajores, cocadas, melcocha, caramelos, galletas, brownies, cupcakes, torta, tortas, pastel, pasteles, pie, tres, leches
+carne < alimentos: carne, carnes, pollo, pollos, gallina, chancho, cerdo, res, pescado, pescados, mariscos, camaron, camarones, conchas, cangrejo, huevos, huevo, cuy, borrego, chivo, embutidos, salchichas, chuleta, chuletas, costilla, costillas, chorizo, chorizos, lomo, pechuga
+saco < ropa: saco, sacos, chompa, chompas, sueter, sueteres, buzo, buzos, hoodie, cardigan, polar
+camisa < ropa: camisa, camisas, camiseta, camisetas, blusa, blusas, polo, polos, top, tops, playera, guayabera
+pantalon < ropa: pantalon, pantalones, jean, jeans, falda, faldas, short, shorts, calentador, calentadores, leggins, licra, bermuda, bermudas, overol, anaco, anacos
+vestido < ropa: vestido, vestidos, enterizo, traje, trajes, terno, ternos, smoking, gala
+calzado < ropa: zapato, zapatos, zapatillas, botas, botines, sandalias, calzado, tenis, chanclas, alpargatas, mocasines
+accesorios < ropa: accesorio, accesorios, cartera, carteras, bolso, bolsos, mochila, mochilas, cinturon, gorra, gorras, sombrero, sombreros, aretes, collar, collares, pulsera, pulseras, anillo, anillos, reloj, gafas
+infantil < ropa: bebe, bebes, coche, cuna, panales, juguete, juguetes, peluche, peluches, mameluco, coches
+italiano < idiomas: italiano
+chino < idiomas: chino, mandarin
+japones < idiomas: japones
+senas < idiomas: senas
+shuar < idiomas: shuar
+matematicas < educacion: matematica, matematicas, mate, algebra, calculo, aritmetica, geometria, estadistica, probabilidad, trigonometria, ecuaciones, diferenciales, lineal
+fisica_quimica < educacion: fisica, quimica, biologia, ciencias, ciencia, laboratorio, astronomia
+humanidades < educacion: historia, filosofia, sociologia, antropologia, literatura, ensayo, tesis, redaccion, ortografia, investigacion, metodologia
+tareas < educacion: tareas, deberes, refuerzo, nivelacion, regularizacion, examen, examenes, ingreso, preuniversitario, senescyt
+musica < educacion: musica, musical, guitarra, piano, teclado, charango, violin, quena, zampona, canto, cantar, bateria, ukelele, solfeo, bajo, flauta, saxofon, trompeta, percusion, tambor, rondador
+abogacia < profesional: abogado, abogada, abogados, juridica, juridico, legal, legales, asesoria, ley, leyes, derecho, demanda, contrato, contratos, divorcio, pension, alimentos, laboral, tramite, tramites, notaria, escrituras, juicio, defensa
+ingenieria < profesional: ingeniero, ingeniera, ingenieria, civil, estructural, planos, plano, calculo, topografia, topografo, electrica, electronica, ambiental, industrial, mecanica, sistemas, arquitecto, arquitecta, arquitectura, diseno, interiores
+contabilidad < profesional: contador, contadora, contabilidad, impuestos, declaracion, sri, iva, renta, facturacion, factura, facturas, ruc, finanzas, financiero, financiera, auditoria, presupuesto
+*profesional: profesional, profesionales, titulo, licenciado, licenciada, magister, especialista, consultoria, consultor, consultora
+salud_profesional < profesional: medico, medica, doctor, doctora, odontologo, odontologa, psicologo, psicologa, enfermera, enfermero, nutricionista, fisioterapeuta, obstetriz, veterinario, veterinaria
+cuidado_ninos < cuidado: ninera, ninero, ninos, nina, nino, guagua, guaguas, bebe, bebes, hijos, hijo, hija, wawa, babysitter, guarderia
+cuidado_mayores < cuidado: adulto, mayor, mayores, abuelo, abuela, abuelos, anciano, anciana, acompanante, enfermo, enferma
+plantas_cuidado < agro: plantas, planta, jardin, jardines, jardineria, jardinero, podar, poda, regar, riego, cesped, macetas, maceta, orquideas, flores, flor, suculentas, cactus
+limpieza < hogar: limpieza, limpiar, aseo, asear, lavar, lavado, planchar, planchado, desinfeccion, empleada, domestica, limpia
+mudanza < transporte: mudanza, mudanzas, flete, fletes, camioneta, camion, carga, cargar, acarreo, trasteo
+viajes < transporte: viaje, viajes, aventon, carro, auto, llevar, traslado, aeropuerto, ruta, rutas, carpool, taxi
+tecnologia_servicios < tecnologia: pagina, web, sitio, tienda, online, redes, sociales, community, manager, marketing, publicidad, seo, app, aplicacion, base, datos, excel, word, office
+fotografia < arte: foto, fotos, fotografia, fotografias, fotografo, fotografa, retrato, retratos, sesion, video, videos, filmacion, edicion, editar, camara, dron
+reparacion_ropa < reparacion: costura, coser, costurera, sastre, sastreria, bastas, basta, remendar, remiendo, cierre, cierres, zurcir, ajuste, entallar
+
+# v0.8: delivery (quien lleva cosas de un lugar a otro de la ciudad)
+entregas < transporte: delivery, deliverys, entrega, entregas, domicilio, mensajeria, mensajero, mensajera, encomienda, encomiendas, paquete, paquetes, paqueteria, repartidor, repartidora, repartir, reparto, motorizado, motorizada

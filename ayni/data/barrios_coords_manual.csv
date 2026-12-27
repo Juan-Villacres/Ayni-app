@@ -1,0 +1,17 @@
+# Ubicación APROXIMADA (centro del barrio, ±1 km) de los barrios que OpenStreetMap no trae como punto.
+# Solo se usa si el script no encuentra el barrio en los datos de OpenStreetMap. Corríjanla si conocen mejor.
+barrio,lat,lon
+Centro Histórico,-0.2201,-78.5123
+Quitumbe,-0.2955,-78.5530
+La Ecuatoriana,-0.3080,-78.5610
+La Argelia,-0.2690,-78.5120
+La Mena,-0.2570,-78.5480
+Ponceano,-0.1050,-78.4830
+Belisario Quevedo,-0.1960,-78.5070
+La Gasca,-0.1985,-78.5050
+Cochapamba,-0.1640,-78.5040
+Comité del Pueblo,-0.1180,-78.4610
+El Inca,-0.1380,-78.4730
+La Concepción,-0.1500,-78.4900
+Quito Tenis,-0.1730,-78.4960
+San Antonio de Pichincha,-0.0020,-78.4460

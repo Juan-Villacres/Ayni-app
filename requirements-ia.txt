@@ -1,0 +1,6 @@
+# Opcional: mejora la IA de Ayni.  Necesita ~2 GB de espacio y algo más de memoria.
+#   pip install -r requirements-ia.txt
+# Emparejamiento semántico neuronal (modelo multilingüe libre; se descarga solo la primera vez)
+sentence-transformers>=2.7
+# Detector automático de desnudos en fotos
+# nudenet: ver requirements-fotos.txt

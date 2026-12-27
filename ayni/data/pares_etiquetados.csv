@@ -1,0 +1,205 @@
+deseo,oferta,cat_deseo,cat_oferta,match
+# --------------------------------------------------------------- cuidados
+quiero que saquen a pasear a mi perro,cuido mascotas,cuidados,cuidados,1
+que alguien cuide a mi gato el fin de semana,Cuidar GAto,cuidados,cuidados,1
+Cuidar GAto,Cuidar GAto,cuidados,cuidados,1
+cuidar a mi perrita mientras viajo,paseo y cuido perros,cuidados,cuidados,1
+alguien que dé de comer a mis gatos,cuido mascotas en tu casa,cuidados,cuidados,1
+bañar a mi perro,peluquería canina,cuidados,cuidados,1
+cuidar a mi abuelita en las tardes,acompañamiento a adultos mayores,cuidados,cuidados,1
+que cuiden a mi hijo de 5 años,cuido niños por horas,cuidados,cuidados,1
+niñera para el sábado,cuidado de niños,cuidados,cuidados,1
+regar mis plantas en vacaciones,cuido plantas y jardines,cuidados,agro,1
+cuidar a mi perro,clases de inglés,cuidados,educacion,0
+cuidar a mi gato,arreglo de computadoras,cuidados,tecnologia,0
+cuidar a mi abuelita,cuido mascotas,cuidados,cuidados,0
+que cuiden a mi bebé,paseo perros,cuidados,cuidados,0
+pasear a mi perro,comida para perros,cuidados,alimentos,0
+cuidar a mi perro,vendo collar para perro,cuidados,otros,0
+# --------------------------------------------------------------- clases
+clases de alfarería,doy clases de cerámica,educacion,educacion,1
+aprender a modelar barro,taller de cerámica,educacion,arte,1
+clases de inglés,profesora de inglés,educacion,educacion,1
+aprender inglés,clases de ingles para niños y adultos,educacion,educacion,1
+clases de inglez,clases de inglés,educacion,educacion,1
+practicar conversación en inglés,tutorías de inglés conversacional,educacion,educacion,1
+clases de matemáticas para el colegio,refuerzo escolar de matemáticas,educacion,educacion,1
+ayuda con cálculo diferencial,clases de cálculo y álgebra,educacion,educacion,1
+clases de física,tutor de física y química,educacion,educacion,1
+aprender a tocar guitarra,clases de guitarra,educacion,arte,1
+clases de piano,profesora de piano y teclado,educacion,arte,1
+aprender salsa,clases de baile,educacion,arte,1
+aprender a bailar,clases de salsa y bachata,educacion,arte,1
+clases de equitación,montar a caballo en Nono,educacion,otros,1
+aprender a montar a caballo,clases de equitación,educacion,educacion,1
+clases de kichwa,enseño kichwa,educacion,educacion,1
+aprender a programar en python,clases de programación,educacion,tecnologia,1
+clases de dibujo,taller de dibujo y pintura,educacion,arte,1
+aprender a tejer,clases de tejido a crochet,educacion,arte,1
+clases de natación para mi hija,instructora de natación,educacion,salud,1
+clases de yoga,yoga para principiantes,salud,salud,1
+clases de inglés,clases de francés,educacion,educacion,0
+clases de francés,profesora de inglés,educacion,educacion,0
+clases de matemáticas,clases de inglés,educacion,educacion,0
+clases de guitarra,vendo guitarra usada,educacion,arte,0
+clases de cerámica,venta de vajilla de cerámica,educacion,hogar,0
+aprender a cocinar,almuerzo casero,educacion,alimentos,0
+clases de natación,vendo traje de baño,educacion,ropa,0
+clases de piano,afinación de guitarras,educacion,oficios,0
+clases de física,clases de baile,educacion,arte,0
+clases de yoga,clases de alemán,salud,educacion,0
+clases de kichwa,clases de chino mandarín,educacion,educacion,0
+# --------------------------------------------------------------- salud
+calzar una muela,odontóloga,salud,salud,1
+me duele una muela,consulta odontológica,salud,salud,1
+limpieza dental,dentista general,salud,profesional,1
+un masaje para la espalda,masajes relajantes,salud,salud,1
+masaje descontracturante,terapia de masajes,salud,salud,1
+consulta con psicóloga,acompañamiento psicológico,salud,profesional,1
+alguien que me escuche y me oriente,terapia psicológica,salud,salud,1
+control de presión arterial,consulta de medicina general,salud,profesional,1
+corte de cabello,peluquería a domicilio,salud,salud,1
+cortarme el pelo,barbería,salud,salud,1
+arreglo de uñas,manicure y pedicure,salud,salud,1
+calzar una muela,masajes relajantes,salud,salud,0
+consulta con psicóloga,consulta odontológica,salud,salud,0
+corte de cabello,vendo champú artesanal,salud,otros,0
+un masaje,clases de yoga,salud,salud,0
+# --------------------------------------------------------------- comida
+un almuerzo,almuerzos caseros,alimentos,alimentos,1
+un almuerzo,Almuerzo casero con pollo,alimentos,alimentos,1
+un plato de hornado,almuerzos caseros,alimentos,alimentos,1
+quiero comer un seco de pollo,almuerzo casero con pollo,alimentos,alimentos,1
+pan para el desayuno,pan de masa madre,alimentos,alimentos,1
+una torta de cumpleaños,pastelería y tortas por pedido,alimentos,alimentos,1
+un pastel para la fiesta de mi hija,tortas decoradas,alimentos,alimentos,1
+verduras frescas,hortalizas orgánicas de mi huerta,alimentos,agro,1
+huevos de campo,huevos criollos,alimentos,agro,1
+café de altura,café de Loja tostado,alimentos,alimentos,1
+una colada morada,colada morada y guaguas de pan,alimentos,alimentos,1
+un almuerzo,Pan de masa madre recién horneado,alimentos,alimentos,0
+una torta,almuerzo casero,alimentos,alimentos,0
+verduras frescas,pan de masa madre,alimentos,alimentos,0
+café,clases de cocina,alimentos,educacion,0
+un almuerzo,clases de matemáticas,alimentos,educacion,0
+miel de abeja,mermelada de mora,alimentos,alimentos,0
+# --------------------------------------------------------------- ropa
+un saco,chompa de lana de borrego,ropa,ropa,1
+un saco de lana,suéter tejido a mano,ropa,ropa,1
+una chompa para el frío,abrigo de lana,ropa,ropa,1
+zapatos talla 38,calzado de cuero talla 38,ropa,ropa,1
+una camisa blanca,camisa de algodón blanca,ropa,ropa,1
+un vestido para una boda,vestido de fiesta,ropa,ropa,1
+ropa para bebé,ropa de niño de 0 a 12 meses,ropa,ropa,1
+arreglar el basta de un pantalón,costura y arreglos de ropa,oficios,oficios,1
+coser un cierre,modistería,oficios,oficios,1
+un saco,zapatos talla 40,ropa,ropa,0
+zapatos talla 38,camisa de algodón,ropa,ropa,0
+un vestido,arreglo de pantalones,ropa,oficios,0
+ropa para bebé,cuido niños,ropa,cuidados,0
+una chompa,clases de tejido,ropa,educacion,0
+# --------------------------------------------------------------- hogar y oficios
+arreglar una fuga en el baño,gasfitería,oficios,oficios,1
+arreglar la tubería de la cocina,plomero con experiencia,oficios,oficios,1
+pintar mi cuarto,pintor de casas,oficios,oficios,1
+ayuda para pintar una pared,pintura de interiores,oficios,oficios,1
+arreglar el enchufe,electricista,oficios,oficios,1
+instalar una lámpara,instalaciones eléctricas,oficios,oficios,1
+arreglar una silla rota,carpintería y reparación de muebles,oficios,oficios,1
+una repisa pequeña,carpintero hace repisas y muebles,hogar,oficios,1
+una mesa de comedor,vendo mesa de madera,hogar,hogar,1
+cambiar la chapa de la puerta,cerrajería,oficios,oficios,1
+limpieza de mi departamento,limpieza de casas,oficios,oficios,1
+ayuda con la mudanza,camioneta para mudanzas y fletes,transporte,transporte,1
+arreglar una fuga,electricista,oficios,oficios,0
+pintar mi cuarto,clases de pintura al óleo,oficios,arte,0
+una mesa,arreglo de sillas,hogar,oficios,0
+cambiar la chapa,limpieza de casas,oficios,oficios,0
+ayuda con la mudanza,clases de manejo,transporte,educacion,0
+# --------------------------------------------------------------- tecnología
+arreglar mi computadora,reparación de laptops,tecnologia,tecnologia,1
+formatear mi laptop,soporte técnico de computadoras,tecnologia,tecnologia,1
+mi celular no carga,reparación de celulares,tecnologia,tecnologia,1
+cambiar la pantalla de mi teléfono,arreglo de celulares,tecnologia,tecnologia,1
+una computadora,vendo laptop usada,tecnologia,tecnologia,1
+hacer una página web,diseño de páginas web,tecnologia,tecnologia,1
+instalar office,soporte técnico,tecnologia,tecnologia,1
+arreglar mi computadora,vendo computadora usada,tecnologia,tecnologia,0
+una computadora,reparación de computadoras,tecnologia,tecnologia,0
+arreglar mi celular,vendo celular,tecnologia,tecnologia,0
+hacer una página web,clases de inglés,tecnologia,educacion,0
+mi celular no carga,electricista,tecnologia,oficios,0
+# --------------------------------------------------------------- profesional
+asesoría legal para un contrato de arriendo,abogada,profesional,profesional,1
+ayuda con un trámite de divorcio,asesoría jurídica,profesional,profesional,1
+hacer mi declaración del impuesto a la renta,contadora,profesional,profesional,1
+llevar la contabilidad de mi negocio,servicios contables,profesional,profesional,1
+planos para ampliar mi casa,arquitecto,profesional,profesional,1
+revisar la estructura de mi casa,ingeniero civil,profesional,profesional,1
+traducir un documento al inglés,traducciones inglés español,profesional,educacion,1
+asesoría legal,contadora,profesional,profesional,0
+planos para mi casa,abogada,profesional,profesional,0
+declaración de impuestos,arquitecto,profesional,profesional,0
+# --------------------------------------------------------------- arte y otros
+fotos para mi boda,fotógrafo de eventos,arte,arte,1
+un cuadro para mi sala,pinturas al óleo de paisajes,arte,arte,1
+un cuadro para mi sala,arte decorativo para paredes,arte,arte,1
+música para una fiesta,dj para eventos,arte,arte,1
+un retrato de mi familia,dibujo retratos a lápiz,arte,arte,1
+un tejido artesanal,artesanías de Otavalo,arte,arte,1
+fotos para mi boda,vendo cámara,arte,tecnologia,0
+un cuadro para mi sala,clases de dibujo,arte,educacion,0
+música para la fiesta,clases de guitarra,arte,educacion,0
+# --------------------------------------------------------------- agro
+semillas de maíz,semillas nativas de maíz y fréjol,agro,agro,1
+plantas para mi huerto,plántulas de hortalizas,agro,agro,1
+abono para mis plantas,compost y humus de lombriz,agro,agro,1
+ayuda para armar un huerto,asesoría en huertos urbanos,agro,agro,1
+semillas de maíz,abono orgánico,agro,agro,0
+abono,semillas de tomate,agro,agro,0
+# --------------------------------------------------------------- transporte y entregas
+que lleven un paquete a Cumbayá,delivery en moto,transporte,entregas,1
+mandar unos documentos al centro,mensajería y encomiendas,transporte,entregas,1
+alguien que recoja un pedido,repartidor con moto,entregas,entregas,1
+un delivery,motorizado para entregas,entregas,entregas,1
+llevar un mueble a otra casa,flete en camioneta,transporte,transporte,1
+que me lleven al aeropuerto,llevo en mi carro al aeropuerto,transporte,transporte,1
+arreglar mi bicicleta,mecánica de bicicletas,oficios,transporte,1
+un delivery,clases de manejo,entregas,educacion,0
+que lleven un paquete,vendo moto,transporte,transporte,0
+arreglar mi bicicleta,delivery en bicicleta,oficios,entregas,0
+llevar un mueble,delivery en moto de comida,transporte,entregas,0
+que me lleven al aeropuerto,mensajería de documentos,transporte,entregas,0
+# --------------------------------------------------------------- casos de pruebas anteriores y de la comunidad
+un plato de hornado,Almuerzos caseros,alimentos,alimentos,1
+quiero que saquen a pasear a mi perro,cuido mascota,otros,cuidados,1
+Alguien que pasee a mi perrita los martes,Cuido mascotas,cuidados,cuidados,1
+cuidar al perro,cuidado de mascota,cuidados,cuidados,1
+cuidar al perro,paseador de perros,cuidados,cuidados,1
+equitación,clases de montar a caballo,educacion,educacion,1
+calzar una muela,servicio odontológico,salud,salud,1
+un almuerzo,almuerzo con pollo,alimentos,alimentos,1
+almuerzo con pollo,almuerzo casero,alimentos,alimentos,1
+pantalón rojo talla M,pantalón fucsia talla M,ropa,ropa,1
+un saco,chompa de lana,ropa,ropa,1
+clases de salsa,clases de bachata y salsa,educacion,arte,1
+Clases de inglés,2 horas de clases de inglés,educacion,educacion,1
+Clases de inglés,inglés conversacional,educacion,educacion,1
+arreglar fugas de agua,gasfitería,oficios,oficios,1
+asesoría jurídica,abogada laboral,profesional,profesional,1
+Clases de estadística,clases de matemáticas,educacion,educacion,1
+arreglar mi computadora,formateo y mantenimiento de computadoras,tecnologia,tecnologia,1
+calzar una muela,calzado deportivo,salud,ropa,0
+clases de salsa,salsa de tomate casera,educacion,alimentos,0
+Clases de inglés,clases de francés,educacion,educacion,0
+pasear a mi perro,clases de física,cuidados,educacion,0
+un saco,pantalón jean,ropa,ropa,0
+libros de cocina,software libre,educacion,tecnologia,0
+arreglar mi computadora,computadora usada,tecnologia,tecnologia,0
+almuerzo,zapatos,alimentos,ropa,0
+fisioterapia,clases de física,salud,educacion,0
+Cuidar GAto,Cuidar GAto,cuidados,cuidados,1
+cuidar a mi gato,Cuido mascotas y paseo perros,cuidados,cuidados,1
+aprender a tornear barro,taller de alfarería,educacion,arte,1
+clases de cerámica,vendo cerámica para el piso,educacion,hogar,0
+cuidar a mi gato,vendo arena para gatos,cuidados,otros,0

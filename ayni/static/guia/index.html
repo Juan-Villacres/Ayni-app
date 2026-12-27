@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ayni: guía de uso</title>
+<meta name="claude:search" content="Guía de uso animada de la app de trueque Ayni: en un celular se ven las pantallas reales de Feria, Se busca, Minga, el botón +, Lazos, Delivery y Yo, con una flecha de mouse que se mueve hasta cada botón y cápsulas breves que explican qué pasa al tocarlo. Recorrido o tutorial de bienvenida con una comunidad de ejemplo.">
+<style>
+@font-face{font-family:"Heros Cn";src:url(fonts/heros-cn-bold.woff) format("woff");font-weight:700;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#EFE6D6,#120D0A);--paper:light-dark(#F7F1E6,#1E1712);--ink:light-dark(#15110E,#EFE6D6);--muted:light-dark(#6C6258,#A99A88);--rojo:#D3261C;--maiz:#F5C000;--fucsia:#E2367F;--noche:#15110E;--display:"Heros Cn","Arial Narrow","Roboto Condensed",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--maiz);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--noche);color:#EFE6D6;border-bottom:5px solid var(--rojo);padding:12px 16px 0}
+.top .in{max-width:760px;margin:auto}
+.top h1{font-family:var(--display);text-transform:uppercase;font-size:clamp(30px,6vw,44px);line-height:1;margin:0 0 10px}
+.top h1 span{background:var(--rojo);padding:0 .12em}
+.top .back{display:inline-block;margin:0 0 8px;color:#EFE6D6;font-weight:700;text-decoration:none;border:2px solid #EFE6D6;padding:4px 12px;border-radius:20px}
+/* v0.13: dentro de Ayni, una sola sección y sin cabecera (la abre cada entorno la primera vez) */
+body.embed{background:transparent}
+body.embed .top,body.embed .note{display:none}
+body.embed .stage{padding:8px 8px 10px;gap:8px}
+body.embed .phone{width:min(100%,400px,calc((100svh - 140px) * .4621));box-shadow:5px 5px 0 var(--rojo)}
+.xclose{display:none;position:fixed;top:6px;right:6px;z-index:20;width:44px;height:44px;border:2px solid #15110E;border-radius:50%;background:#F7F1E6;color:#15110E;font:700 24px/1 system-ui;box-shadow:2px 2px 0 #15110E}
+body.embed .xclose{display:grid;place-items:center}
+/* v0.13.2: etiqueta «Guía» arriba a la izquierda, botón «Cerrar guía», y tocar fuera la cierra */
+.glabel,.gclose{display:none}
+body.embed .glabel{display:block;position:fixed;top:10px;left:10px;z-index:20;background:#F5C000;color:#15110E;font:700 15px/1 "Heros Cn","Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.03em;padding:7px 12px 6px;border:2px solid #15110E;box-shadow:2px 2px 0 #15110E}
+body.embed .gclose{display:block;margin:2px auto 0;min-height:40px;padding:0 22px;border:2px solid #F7F1E6;background:transparent;color:#F7F1E6;font:700 15px system-ui;border-radius:20px;cursor:pointer}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:10px;scrollbar-width:none}
+.tabs button{flex:none;min-height:40px;padding:0 14px;border:2px solid #EFE6D6;background:transparent;color:#EFE6D6;font-weight:700;border-radius:20px}
+.tabs button.on{background:var(--maiz);color:#15110E;border-color:var(--maiz)}
+</style>
+<header class="top"><div class="in">
+  <a class="back" id="back" href="/#/feria" hidden>← Volver a Ayni</a>
+  <h1>Guía <span>de uso</span></h1>
+  <div class="tabs" id="tabs" role="tablist"></div>
+</div></header>
+
+<style>
+.stage{display:grid;justify-items:center;gap:14px;padding:18px 12px 28px;max-width:100vw;overflow-x:hidden}
+.phone{position:relative;width:min(100%,400px,calc((100svh - 200px) * .4621));aspect-ratio:390/844;border:10px solid var(--noche);border-radius:34px;background:#000;box-shadow:8px 8px 0 var(--rojo);overflow:hidden;cursor:pointer}
+.phone img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .45s}
+.phone img.out{opacity:0}
+.phone img.tall{height:auto;bottom:auto;object-fit:fill;transition:opacity .45s,transform var(--dur,6s) cubic-bezier(.45,0,.55,1)}
+.phone img.navov{z-index:1;top:auto;bottom:0;height:auto;transition:opacity .3s}
+.ring{position:absolute;z-index:2;border:3px solid var(--fucsia);border-radius:8px;box-shadow:0 0 0 4px rgba(226,54,127,.25);opacity:0;transition:opacity .3s;pointer-events:none}
+.ring.on{opacity:1;animation:pulse 1.4s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 10px rgba(226,54,127,.08)}}
+.cur{position:absolute;z-index:6;width:30px;height:30px;margin:-3px 0 0 -6px;transition:left 1s cubic-bezier(.45,.05,.25,1),top 1s cubic-bezier(.45,.05,.25,1);pointer-events:none;filter:drop-shadow(2px 3px 2px rgba(0,0,0,.45))}
+.cur svg{width:100%;height:100%;transition:transform .15s}
+.cur.press svg{transform:scale(.8)}
+.rip{position:absolute;z-index:5;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;border:3px solid var(--rojo);opacity:0;pointer-events:none}
+.rip.go{animation:rip .7s ease-out}
+@keyframes rip{0%{opacity:1;transform:scale(.4)}100%{opacity:0;transform:scale(3.4)}}
+.type{position:absolute;z-index:3;background:#fff;color:#15110E;border:2px solid var(--rojo);border-radius:6px;padding:5px 9px;font:14px system-ui;white-space:nowrap;overflow:hidden;opacity:0;transition:opacity .3s}
+.type.on{opacity:1}
+.type i{display:inline-block;width:2px;height:1em;background:var(--rojo);vertical-align:-2px;margin-left:1px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.tip{position:absolute;z-index:7;left:6%;width:88%;background:var(--noche);color:#F7F1E6;border:2px solid var(--maiz);border-radius:12px;padding:10px 12px 11px;font:600 15px/1.35 system-ui;box-shadow:4px 4px 0 var(--rojo);opacity:0;transform:translateY(6px) scale(.97);transition:opacity .35s,transform .35s;pointer-events:none}
+.tip.on{opacity:1;transform:none}
+.tip b{display:block;font:700 12px system-ui;color:var(--maiz);margin-bottom:2px}
+.tip::after{content:"";position:absolute;left:var(--ax,50%);width:14px;height:14px;background:var(--noche);border:2px solid var(--maiz);transform:translateX(-50%) rotate(45deg)}
+.tip.up::after{bottom:-9px;border-top:0;border-left:0}
+.tip.na::after{display:none}
+.tip.down::after{top:-9px;border-bottom:0;border-right:0}
+.ctrl{display:grid;grid-template-columns:auto auto auto 132px;gap:10px;align-items:center;max-width:100%}
+.ctrl button{width:52px;height:46px;border:2px solid var(--ink);background:var(--paper);color:var(--ink);font-size:18px;font-weight:700;box-shadow:3px 3px 0 var(--ink)}
+.ctrl button.main{background:var(--rojo);color:#fff}
+.ctrl button:disabled{opacity:.35}
+.dots{display:flex;flex-wrap:wrap;gap:3px;width:132px;align-content:center}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--muted);opacity:.4}
+.dots i.done{opacity:.8}.dots i.now{background:var(--rojo);opacity:1;transform:scale(1.35)}
+.ring.blink{animation:blinkr .45s steps(2) 5,pulse 1.4s ease-in-out 2.25s infinite}
+@keyframes blinkr{0%{opacity:1;border-color:var(--maiz);box-shadow:0 0 0 8px rgba(245,192,0,.55)}50%{opacity:.15}}
+.note{font-size:13px;color:var(--muted);margin:0}
+</style>
+<span class="glabel" aria-hidden="true">Guía</span>
+<button class="xclose" id="xclose" aria-label="Cerrar la guía">×</button>
+<main class="stage">
+  <div class="phone" id="phone" aria-live="polite">
+    <img id="imA" alt=""><img id="imB" alt="" class="out"><img id="navov" class="navov out" alt="">
+    <div class="ring" id="ring"></div>
+    <div class="type" id="type"></div>
+    <div class="rip" id="rip"></div>
+    <div class="tip" id="tip"><b id="tipwho"></b><span id="tiptext"></span></div>
+    <div class="cur" id="cur" style="left:110%;top:105%"><svg viewBox="0 0 24 24"><path d="M3 2l15 11.5-6.6.9 3.9 7.4-3 1.6-3.9-7.5L3 20.5z" fill="#fff" stroke="#15110E" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+  </div>
+  <div class="ctrl">
+    <button id="prev" aria-label="Paso anterior">◀</button>
+    <button id="play" class="main" aria-label="Pausar">❚❚</button>
+    <button id="next" aria-label="Paso siguiente">▶</button>
+    <div class="dots" id="dots"></div>
+  </div>
+  <p class="note">Comunidad de prueba: personas y fotos de ejemplo.</p>
+</main>
+
+<script>
+{
+const S = [{"img": "f0", "ch": "Feria", "who": "Elena", "t": "En Ayni todo va en pares: indicas lo que deseas y lo que ofreces. Tu deseo entra a «Se busca» y tu oferta a la «Feria».", "act": "scroll", "txt": null, "r": null, "full": 1, "nav": 1}, {"img": "f1", "ch": "Feria", "who": "Elena", "t": "Elena escribe «pan de masa madre» en la barra de búsqueda.", "act": "type", "txt": "pan de masa madre", "r": [8.2, 38.2, 62.7, 4.7]}, {"img": "f2", "ch": "Feria", "who": "Elena", "t": "Elena elige el pan de Diego. Elegir algo aquí lo registra como un deseo; luego ofreces lo que puedes dar.", "act": "click", "txt": null, "r": [7.4, 54.8, 37.4, 7.1]}, {"img": "f3", "ch": "Feria", "who": "Elena", "t": "Diego subió tres fotos de su pan. Elena las desliza para verlas.", "act": "look", "txt": null, "r": [0.0, 7.8, 100.0, 34.7]}, {"img": "f3b", "ch": "Feria", "who": "Elena", "t": "", "act": "look", "txt": null, "r": [0.0, 7.8, 100.0, 34.7]}, {"img": "f3c", "ch": "Feria", "who": "Elena", "t": "", "act": "look", "txt": null, "r": [0.0, 7.8, 100.0, 34.7]}, {"img": "f4", "ch": "Feria", "who": "Elena", "t": "Si deseas, toca el nombre de Diego para ver su perfil.", "act": "click", "txt": null, "r": [9.2, 49.1, 18.5, 1.9]}, {"img": "f5", "ch": "Feria", "who": "Elena", "t": "Así ve Elena el perfil de Diego: lo que sabe hacer, fotos de lo que hace, sus reseñas y a cuántas personas ha cumplido. Con su perfil, Diego se da a conocer y genera confianza.", "act": "scroll", "txt": null, "r": null, "full": 1, "nav": 1}, {"img": "f6", "ch": "Feria", "who": "Elena", "t": "Su deseo, el pan, ya quedó anotado. Ahora Elena escribe lo que ofrece a la red.", "act": "type", "txt": "Clases de inglés", "r": [8.2, 47.1, 83.6, 5.9]}, {"img": "f7", "ch": "Feria", "who": "Elena", "t": "Elena toca «Pedir y ofrecer»: su deseo y su oferta se publican juntos.", "act": "click", "txt": null, "r": [4.1, 80.3, 91.8, 5.5]}, {"img": "f8", "ch": "Feria", "who": "Elena", "t": "Listo: la oferta de Elena ya está en la Feria, y su deseo de pan en «Se busca».", "act": "look", "txt": null, "r": [4.1, 43.1, 44.1, 22.9]}, {"img": "s1", "ch": "Se busca", "who": "Rafa", "t": "«Se busca» reúne los deseos de la red. Es anónimo: se ve qué se necesita, no quién.", "act": "click", "txt": null, "r": [7.4, 46.2, 37.4, 7.5]}, {"img": "s2", "ch": "Se busca", "who": "Rafa", "t": "Rafa elige un deseo: Ayni entiende que puede cumplirlo y lo vuelve su oferta.", "act": "look", "txt": null, "r": [4.1, 10.0, 91.8, 23.2]}, {"img": "s3", "ch": "Se busca", "who": "Rafa", "t": "Ahora Rafa escribe lo que desea a cambio.", "act": "type", "txt": "Clases de guitarra", "r": [8.2, 59.1, 83.6, 5.9]}, {"img": "s4", "ch": "Se busca", "who": "Rafa", "t": "Con palabras clave, la red encuentra mejor quién se lo puede dar. Luego Rafa publica el par.", "act": "look", "txt": null, "r": [8.2, 63.6, 83.6, 5.9]}, {"img": "m1", "ch": "Minga", "who": "Rafa", "t": "Rafa puede convocar su propia actividad o difundir una que ya existe.", "act": "click", "txt": null, "r": [4.1, 42.9, 46.6, 5.5]}, {"img": "m2", "ch": "Minga", "who": "Rafa", "t": "Actividades colectivas: mingas, ferias, conversatorios, música.", "act": "click", "txt": null, "r": [54.9, 47.6, 37.9, 4.7]}, {"img": "m3", "ch": "Minga", "who": "Rafa", "t": "Rafa toca «Me apunto»: entra a la lista y al chat del grupo.", "act": "click", "txt": null, "r": [4.6, 89.3, 90.8, 5.5]}, {"img": "m4", "ch": "Minga", "who": "Rafa", "t": "Coordinan en el chat grupal.", "act": "click", "txt": null, "r": [4.6, 89.3, 44.1, 5.5]}, {"img": "p1", "ch": "+", "who": "Rafa", "t": "Publica un par oferta-deseo nuevo.", "act": "click", "txt": null, "r": [42.4, 90.9, 15.1, 7.2]}, {"img": "p2", "ch": "+", "who": "Rafa", "t": "Rafa elige qué tipo de cosa ofrece.", "act": "click", "txt": null, "r": [8.2, 44.7, 26.5, 10.5]}, {"img": "p3", "ch": "+", "who": "Rafa", "t": "Rafa escribe su oferta. Puede sumar hasta 3 fotos.", "act": "type", "txt": "Fotografía para tu evento", "r": [8.2, 47.1, 83.6, 5.9]}, {"img": "p4", "ch": "+", "who": "Rafa", "t": "Permanente: la oferta se renueva sola cada vez que se cumple.", "act": "look", "txt": null, "r": [21.8, 48.9, 34.4, 2.0]}, {"img": "p5", "ch": "+", "who": "Rafa", "t": "Abajo, Rafa escribe lo que desea y publica el par.", "act": "click", "txt": null, "r": [4.1, 80.3, 91.8, 5.5]}, {"img": "h1", "ch": "+", "who": "Hugo", "t": "¿Un negocio de comida? Hugo elige «Huecas»: el espacio para huecas, puestos y restaurantes.", "act": "click", "txt": null, "r": [36.7, 43.9, 26.5, 12.3]}, {"img": "h2", "ch": "+", "who": "Hugo", "t": "Hugo escribe el nombre de su hueca.", "act": "type", "txt": "Oro Verde", "r": [11.5, 47.1, 76.9, 5.9]}, {"img": "h3", "ch": "+", "who": "Hugo", "t": "La dirección del local: con las dos calles, el punto queda marcado en el mapa.", "act": "look", "txt": null, "r": [11.5, 36.4, 76.9, 27.3]}, {"img": "h4", "ch": "+", "who": "Hugo", "t": "Lo que Hugo ofrece: sus platos y su menú. Puede sumar fotos de la comida, del local o del menú.", "act": "look", "txt": null, "r": [8.2, 47.1, 83.6, 5.9]}, {"img": "h5", "ch": "+", "who": "Hugo", "t": "Una hueca funciona como oferta permanente. Hugo marca sus días y horas, y la hueca sigue en la Feria después de cada intercambio.", "act": "look", "txt": null, "r": [8.2, 25.5, 83.6, 49.0]}, {"img": "h6", "ch": "+", "who": "Ana", "t": "Así ve Rafa la hueca en la Feria: con su nombre y la foto de su comida.", "act": "look", "txt": null, "r": [7.4, 51.7, 37.4, 2.4]}, {"img": "h7", "ch": "+", "who": "Ana", "t": "Rafa la elige: ve dónde está y puede abrir el camino en Google Maps.", "act": "look", "txt": null, "r": [4.1, 30.3, 91.8, 39.4]}, {"img": "l1", "ch": "Lazos", "who": "Elena", "t": "Ayni propuso un lazo: Diego le da pan a Elena. Elena acepta o dice «No puedo».", "act": "click", "txt": null, "r": [51.3, 41.4, 40.0, 5.5]}, {"img": "l2", "ch": "Lazos", "who": "Elena", "t": "Los dos aceptaron: usan el chat para acordar cómo y cuándo.", "act": "click", "txt": null, "r": [21.3, 50.9, 70.3, 7.5]}, {"img": "l3", "ch": "Lazos", "who": "Elena", "t": "Elena y Diego acuerdan lugar y hora.", "act": "click", "txt": null, "r": [73.3, 91.9, 22.1, 5.5]}, {"img": "l4", "ch": "Lazos", "who": "Elena", "t": "Al recibir el pan, Elena le da este código a Diego.", "act": "look", "txt": null, "r": [21.3, 41.3, 70.3, 17.5]}, {"img": "l5", "ch": "Lazos", "who": "Diego", "t": "Diego lo registra: la entrega queda cumplida.", "act": "click", "txt": null, "r": [61.8, 46.4, 29.7, 7.3]}, {"img": "d1", "ch": "Delivery", "who": "Wilson", "t": "Wilson ofrece delivery: lo publica solo aquí, con el botón «Ofrezco delivery y recoger».", "act": "click", "txt": null, "r": [38.3, 29.9, 27.5, 11.5]}, {"img": "d2", "ch": "Delivery", "who": "Wilson", "t": "La oferta de reparto de Wilson: sectores, días, horas y vehículo. Es permanente.", "act": "look", "txt": null, "r": [4.1, 36.4, 91.8, 27.2]}, {"img": "d3", "ch": "Delivery", "who": "Wilson", "t": "Su foto, su vehículo y su placa: así quien pide sabe a quién esperar.", "act": "look", "txt": null, "r": [0.0, 48.2, 100.0, 51.8]}, {"img": "d4", "ch": "Delivery", "who": "Lucía", "t": "Lucía necesita llevar algo: toca «Pedir delivery».", "act": "click", "txt": null, "r": [4.1, 29.9, 31.6, 11.5]}, {"img": "d5", "ch": "Delivery", "who": "Lucía", "t": "Lucía escribe qué se lleva.", "act": "type", "txt": "Una chompa para mi hermana", "r": [8.2, 47.0, 83.6, 5.9]}, {"img": "d6", "ch": "Delivery", "who": "Lucía", "t": "Lucía indica quién entrega la encomienda al repartidor y quién la recibe. Si están en Ayni, verán el avance igual que ella.", "act": "look", "txt": null, "r": [8.2, 22.1, 83.6, 55.7]}, {"img": "d7", "ch": "Delivery", "who": "Lucía", "t": "Dónde se recoge: Lucía escribe las calles y el punto cae en el mapa.", "act": "look", "txt": null, "r": [8.2, 36.4, 83.6, 27.3]}, {"img": "d8", "ch": "Delivery", "who": "Lucía", "t": "Dónde se entrega. Ayni calcula el tiempo de viaje entre los dos puntos.", "act": "look", "txt": null, "r": [8.2, 36.3, 83.6, 27.3]}, {"img": "d9a", "ch": "Delivery", "who": "Ana", "t": "Ana toca el botón amarillo «Involucrado en una entrega»: ahí ve las entregas en las que participa aunque no las haya pedido.", "act": "blink", "txt": null, "r": [68.4, 29.9, 27.5, 11.5]}, {"img": "d9", "ch": "Delivery", "who": "Ana", "t": "Rosa pidió que Wilson le lleve algo a Ana. Ana ve el mapa, los tiempos y quién reparte.", "act": "look", "txt": null, "r": [8.5, 40.0, 83.1, 20.1]}, {"img": "d10", "ch": "Delivery", "who": "Ana", "t": "Al recibir, Ana le da este código a Wilson: así el delivery queda cumplido.", "act": "look", "txt": null, "r": [12.6, 56.6, 74.9, 4.6]}, {"img": "d11", "ch": "Delivery", "who": "Lucía", "t": "Lucía también puede pedir desde la Feria: toca la oferta de reparto de Wilson.", "act": "click", "txt": null, "r": [4.1, 33.2, 44.1, 33.6]}, {"img": "d12", "ch": "Delivery", "who": "Lucía", "t": "Lucía ve el perfil y la calificación de Wilson; su pedido le llega primero a él.", "act": "look", "txt": null, "r": [0.0, 42.5, 100.0, 33.2]}, {"img": "d13", "ch": "Delivery", "who": "Wilson", "t": "Un número en «Ofrezco delivery y recoger» le avisa a Wilson que hay pedidos.", "act": "click", "txt": null, "r": [63.0, 29.0, 4.6, 2.1]}, {"img": "d14", "ch": "Delivery", "who": "Wilson", "t": "Wilson ve el pedido de Hugo y lo toma.", "act": "click", "txt": null, "r": [8.5, 76.0, 83.1, 6.2]}, {"img": "d15", "ch": "Delivery", "who": "Wilson", "t": "Ayni calcula el tiempo por las calles: desde donde está Wilson hasta la recogida, y luego hasta la entrega.", "act": "look", "txt": null, "r": [4.6, 50.9, 90.8, 11.7]}, {"img": "d16", "ch": "Delivery", "who": "Wilson", "t": "Wilson pone su propio estimado; Ayni muestra el promedio de los dos.", "act": "type", "txt": "35", "r": [4.6, 83.1, 90.8, 5.1]}, {"img": "d17", "ch": "Delivery", "who": "Wilson", "t": "Todos los involucrados ven a qué hora se recoge y a qué hora se entrega.", "act": "look", "txt": null, "r": [34.4, 43.9, 57.1, 12.2]}, {"img": "d18", "ch": "Delivery", "who": "Wilson", "t": "«Navegar con Google Maps» abre la ruta desde donde está Wilson: primero la recogida, luego la entrega.", "act": "click", "txt": null, "r": [8.5, 45.9, 83.1, 8.1]}, {"img": "d19", "ch": "Delivery", "who": "Wilson", "t": "Chats separados con cada persona: quien pidió, quien entrega y quien recibe.", "act": "look", "txt": null, "r": [62.0, 47.9, 26.7, 4.3]}, {"img": "y1", "ch": "Yo", "who": "Ana", "t": "Ana puede cambiar su portada o moverla hasta que se vea bien.", "act": "click", "txt": null, "r": [30.2, 22.4, 33.7, 3.8]}, {"img": "y2", "ch": "Yo", "who": "Ana", "t": "Con «Editar», Ana cambia su nombre, lo que sabe hacer y sus intereses.", "act": "click", "txt": null, "r": [78.8, 29.4, 17.1, 4.3]}, {"img": "y3", "ch": "Yo", "who": "Ana", "t": "«Lo que hago»: Ana cuenta su oficio y su experiencia. Lo ve toda la red.", "act": "look", "txt": null, "r": [8.5, 42.8, 83.1, 14.5]}, {"img": "y4", "ch": "Yo", "who": "Ana", "t": "Ana toca su foto de perfil: se abre la historia de lo que hace.", "act": "click", "txt": null, "r": [4.1, 22.5, 26.7, 12.3]}, {"img": "y50", "ch": "Yo", "who": "Ana", "t": "Su historia: fotos de lo que hace, cada una con su descripción.", "act": "look", "txt": null, "r": [0.0, 81.6, 100.0, 9.5]}, {"img": "y51", "ch": "Yo", "who": "Ana", "t": "Las fotos pasan solas; se toca a la derecha para avanzar.", "act": "look", "txt": null, "r": [0.0, 81.6, 100.0, 9.5]}, {"img": "y52", "ch": "Yo", "who": "Ana", "t": "", "act": "look", "txt": null, "r": [0.0, 81.6, 100.0, 9.5]}, {"img": "y6", "ch": "Yo", "who": "Ana", "t": "Sus pares oferta-deseo: Ana los edita o los borra.", "act": "click", "txt": null, "r": [53.6, 47.9, 22.3, 4.3]}];
+// v0.13: ?ch=Feria muestra solo esa sección; &embed=1 es el modo dentro de Ayni
+const QS = new URLSearchParams(location.search), ONLY = QS.get("ch"), EMBED = QS.get("embed") === "1";
+if (ONLY) { const keep = S.filter(s => s.ch === ONLY); if (keep.length) S.splice(0, S.length, ...keep); }
+if (EMBED) document.body.classList.add("embed");
+if (location.pathname.startsWith("/static/guia")) document.getElementById("back").hidden = false;
+const tell = what => { try { parent.postMessage({ ayniGuia: what }, location.origin); } catch (e) {} };
+document.getElementById("xclose").onclick = () => tell("close");
+if (EMBED) {
+  const gc = document.createElement("button");
+  gc.className = "gclose"; gc.type = "button"; gc.textContent = "Cerrar guía";
+  gc.onclick = () => tell("close");
+  document.querySelector(".stage").appendChild(gc);
+  // tocar fuera del teléfono y de los controles cierra la guía
+  document.addEventListener("click", e => { if (!e.target.closest(".phone, .ctrl, .tabs, .xclose, .gclose")) tell("close"); });
+}
+const CH = [["Feria", "🧺"], ["Se busca", "✋"], ["Minga", "⛏️"], ["+", "➕"], ["Lazos", "🔁"], ["Delivery", "🛵"], ["Yo", "🙂"]];
+const $ = id => document.getElementById(id);
+const imgs = [$("imA"), $("imB")];
+let front = 0, i = -1, playing = true, prevPos = null, anim = [];
+S.forEach(s => { const im = new Image(); im.src = `img/${s.img}.jpg`; });
+$("tabs").innerHTML = CH.map(([c, ic]) => `<button role="tab" data-ch="${c}">${c === "+" ? "＋ Publicar" : c}</button>`).join("");
+
+const later = (f, ms) => anim.push(setTimeout(f, ms));
+const readMs = t => Math.max(4200, t.length * 65 + 1000);
+// textos largos: se reparten en varios mensajes seguidos dentro del mismo paso
+function parts(t) {
+  if (!t) return [];
+  if (t.length <= 115) return [t];
+  const sent = t.match(/[^.!?]+[.!?]+[»”"]?\s*|[^.!?]+$/g).map(x => x.trim()).filter(Boolean), out = [];
+  for (const x of sent) { if (out.length && (out[out.length - 1] + " " + x).length <= 115) out[out.length - 1] += " " + x; else out.push(x); }
+  return out;
+}
+const stepMs = s => s.t ? parts(s.t).reduce((a, p) => a + readMs(p) + 350, -350) : 2100;
+// la cápsula nunca se sale del celular: si no cabe, achica la letra y la acomoda dentro
+function fit(tip) {
+  const ph = $("phone").getBoundingClientRect(); let fs = 15;
+  tip.style.fontSize = fs + "px";
+  const over = () => { const r = tip.getBoundingClientRect(); return r.top < ph.top + 4 || r.bottom > ph.bottom - 4; };
+  while (over() && fs > 11) { fs -= 1; tip.style.fontSize = fs + "px"; }
+  if (over()) { const r = tip.getBoundingClientRect(); tip.style.bottom = ""; tip.style.top = r.top < ph.top + 4 ? "2%" : ""; if (!tip.style.top) tip.style.bottom = "2%"; tip.classList.add("na"); }
+}
+
+function show(k) {
+  if (k < 0 || k >= S.length) return;
+  anim.forEach(clearTimeout); anim = [];
+  const s = S[k]; i = k;
+  const back = imgs[1 - front];
+  back.src = `img/${s.img}.jpg`; back.alt = s.t;
+  back.classList.toggle("tall", !!s.full); back.style.transition = "none"; back.style.transform = ""; void back.offsetWidth; back.style.transition = "";
+  if (s.nav) $("navov").src = `img/${s.img}_nav.jpg`;
+  $("navov").classList.toggle("out", !s.nav);
+  back.classList.remove("out"); imgs[front].classList.add("out"); front = 1 - front;
+  [...$("tabs").children].forEach(b => { const on = b.dataset.ch === s.ch; b.classList.toggle("on", on); b.setAttribute("aria-selected", on); if (on) b.scrollIntoView({ inline: "center", block: "nearest" }); });
+  const inCh = S.map((x, n) => [x, n]).filter(([x]) => x.ch === s.ch);
+  $("dots").innerHTML = inCh.map(([, n]) => `<i class="${n < k ? "done" : n === k ? "now" : ""}"></i>`).join("");
+  $("prev").disabled = k === 0;
+  animate(s);
+}
+
+function animate(s) {
+  const ring = $("ring"), cur = $("cur"), rip = $("rip"), ty = $("type"), tip = $("tip");
+  ring.classList.remove("on", "blink"); ty.classList.remove("on"); rip.classList.remove("go"); tip.classList.remove("on");
+  const rd = stepMs(s);
+  if (s.full) {
+    const im = imgs[front], ph = $("phone").clientHeight;
+    const go = () => { const h = im.clientHeight; im.style.setProperty("--dur", (rd + 600) / 1000 + "s"); if (h > ph) im.style.transform = `translateY(${-(h - ph)}px)`; };
+    later(() => im.complete ? go() : (im.onload = go), 1500);
+  }
+  const start = prevPos || [104, 104];
+  const [rx, ry, rw, rh] = s.r || [start[0], start[1], 0, 0], x = rx + rw / 2, y = ry + rh / 2;   // sin objetivo, el puntero se queda quieto
+  cur.style.transition = "none"; cur.style.left = start[0] + "%"; cur.style.top = start[1] + "%";
+  void cur.offsetWidth; cur.style.transition = "";
+  later(() => { cur.style.left = x + "%"; cur.style.top = y + "%"; }, 300);
+  if (s.r) later(() => { Object.assign(ring.style, { left: rx - 1 + "%", top: ry - .5 + "%", width: rw + 2 + "%", height: rh + 1 + "%" }); ring.classList.add("on"); if (s.act === "blink") ring.classList.add("blink"); }, 1200);
+  if (!s.r) {
+  } else if (s.act === "look") {
+    later(() => { cur.style.left = x + 4 + "%"; }, 1600);
+    later(() => { cur.style.left = x + "%"; }, 2200);
+  } else {
+    later(() => { cur.classList.add("press"); rip.style.left = x + "%"; rip.style.top = y + "%"; rip.classList.add("go"); }, 1500);
+    later(() => cur.classList.remove("press"), 1700);
+    if (s.act === "type") {
+      Object.assign(ty.style, { left: rx + 1 + "%", top: ry + .5 + "%", width: rw - 2 + "%" });
+      later(() => { ty.classList.add("on"); typeIt(ty, s.txt || "", 0); }, 1800);
+    }
+  }
+  // cápsula efímera: arriba o abajo del botón, según dónde quede espacio
+  $("tipwho").textContent = s.who ? `${s.ch === "+" ? "Publicar" : s.ch} · ${s.who}` : s.ch;
+  const place = txt => {
+    $("tiptext").textContent = txt;
+    tip.classList.remove("up", "down", "na"); tip.style.top = tip.style.bottom = "";
+    if (!s.r) { tip.classList.add("down"); tip.style.top = "9%"; tip.classList.add("na"); }
+    else if (y > 52) { tip.classList.add("up"); tip.style.bottom = (100 - ry + 3) + "%"; }
+    else { tip.classList.add("down"); tip.style.top = (ry + rh + 3) + "%"; }
+    if (s.r) tip.style.setProperty("--ax", Math.min(88, Math.max(12, (x - 6) / 88 * 100)) + "%");
+    fit(tip);
+  };
+  let at = 1450;
+  parts(s.t).forEach((txt, n) => {
+    const ms = readMs(txt);
+    later(() => { place(txt); tip.classList.add("on"); }, at);
+    later(() => tip.classList.remove("on"), at + ms);
+    at += ms + 350;
+  });
+  if (playing) later(() => (EMBED && i === S.length - 1) ? tell("done") : show(i === S.length - 1 ? 0 : i + 1), 1450 + rd + 550);
+  prevPos = [x, y];
+}
+function typeIt(el, txt, n) {
+  el.textContent = txt.slice(0, n); const c = document.createElement("i"); el.append(c);
+  if (n < txt.length) later(() => typeIt(el, txt, n + 1), 65);
+}
+function setPlay(on) {
+  playing = on;
+  $("play").textContent = on ? "❚❚" : "▶︎";
+  $("play").setAttribute("aria-label", on ? "Pausar" : "Reproducir");
+}
+$("play").onclick = () => { setPlay(!playing); show(i); };
+$("next").onclick = () => show(i === S.length - 1 ? 0 : i + 1);
+$("prev").onclick = () => show(i - 1);
+$("phone").onclick = () => show(i === S.length - 1 ? 0 : i + 1);
+$("tabs").onclick = e => { const b = e.target.closest("[data-ch]"); if (b) show(S.findIndex(s => s.ch === b.dataset.ch)); };
+addEventListener("keydown", e => {
+  if (e.key === "ArrowRight") show(Math.min(i + 1, S.length - 1));
+  if (e.key === "ArrowLeft") show(i - 1);
+  if (e.key === " ") { e.preventDefault(); $("play").click(); }
+});
+show(0);
+}
+</script>
+</body>
+</html>
