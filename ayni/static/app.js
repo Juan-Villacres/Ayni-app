@@ -2782,7 +2782,7 @@ const ACERCA_TXT = [
   "Ayni está diseñada para gestionar las capacidades humanas de manera que cada intercambio de bienes o servicios se realice solo si beneficia a la totalidad de la comunidad. Aquí, 'beneficio' significa que cada usuario tiene la posibilidad de saciar ciertos deseos, mientras brinda aquello que le da sentido a parte de su día a día, permitiendo que la mayoría de usuarios tengan una capacidad similar de acceso a bienes y servicios. Es decir, cada intercambio tiende a disminuir el monopolio al acceso de bienes y servicios (tal como se puede verificar en el siguiente enlace).",
 ];
 const ACERCA_LINKS = [
-  ["Algorítmo usado para disminuir monopolio", "https://github.com/Juan-Villacres/TFM-ABM-Barter-Society"],
+  ["Código para hacer Ayni, cópialo y adáptalo a tu ciudad", "https://github.com/Juan-Villacres/Ayni-app"],
   ["A los jóvenes de Kropotkin", "https://share.google/VejUTDLjDu1xbLAPu"],
 ];
 const ACERCA_IMG = ["diptico-1.jpg|50% 20%", "guia6.jpg|50% 20%", "guia5.jpg|50% 25%", "yo.jpg|50% 30%"];

@@ -1,5 +1,5 @@
 // Service worker: la "cáscara" de la app funciona sin conexión; la API siempre va a la red.
-const SHELL = "ayni-v33";
+const SHELL = "ayni-v34";
 const FILES = ["/", "/static/styles.css", "/static/terminos.js", "/static/app.js", "/static/icon.svg", "/static/logo.svg", "/static/icon-192.png", "/static/manifest.webmanifest", "/static/fonts/heros-cn-bold.woff", "/static/fonts/heros-cn-bolditalic.woff"];
 self.addEventListener("install", e => e.waitUntil(caches.open(SHELL).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener("activate", e => e.waitUntil(
